@@ -1,93 +1,94 @@
 <div align="center">
 
-<!-- Cabecera animada -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=170&section=header&text=Jes%C3%BAs%20Cinta%20Ortega&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20Web%20Full%20Stack&descAlignY=62&descSize=17" alt="Banner Jesús Cinta Ortega" width="100%"/>
+<img src="./banner.svg" alt="Jesús Cinta Ortega — Desarrollador Web Full Stack" width="100%" />
 
-<!-- Texto animado tipo máquina de escribir -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Estudiante+de+2%C2%BA+DAW+en+Madrid;Desarrollador+Web+Full+Stack;Construyendo+aplicaciones+web+de+principio+a+fin" alt="Typing SVG" />
+<br/><br/>
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesus-cinta-ortega)
-[![Email](https://img.shields.io/badge/j32u207@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:j32u207@gmail.com)
+<a href="https://www.linkedin.com/in/jesus-cinta-ortega">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:j32u207@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-1E293B?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" />
+</a>
+&nbsp;
+<img src="https://img.shields.io/badge/MADRID-0F172A?style=flat-square&labelColor=1E293B&color=0F172A" alt="Madrid" />
+&nbsp;
+<img src="https://img.shields.io/badge/ESPAÑA-0F172A?style=flat-square&labelColor=1E293B&color=0F172A" alt="España" />
 
 </div>
 
----
+<br/>
 
-### `>_ about_me.sh`
+### Sobre mí
 
-```bash
-jesus@cinta:~$ neofetch
-> Rol:       Desarrollador Web Full Stack
-> Estudios:  2º DAW · Alcalá de Henares, Madrid
-> Enfoque:   Desarrollo de aplicaciones web completas
-> Estado:    Abierto a prácticas y oportunidades junior
-```
+Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en el IES Alonso de Avellaneda. Me enfoco en construir aplicaciones web completas, conectando interfaz, lógica de servidor y base de datos. En mis primeras prácticas en Logic Future trabajé realizando pruebas manuales en entorno de preproducción, reproduciendo errores y haciendo seguimiento hasta su resolución.
 
 ---
 
-### Tecnologías y herramientas
+### Proyectos
+
+<div align="center">
+  <a href="https://github.com/jesuscintaortega/AmiSiSi-frontend">
+    <img src="./proyecto-amisisi.svg" alt="AmiSiSi-frontend" width="48%" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/jesuscintaortega/liga-pokemon-api-springboot">
+    <img src="./proyecto-pokemon.svg" alt="liga-pokemon-api-springboot" width="48%" />
+  </a>
+</div>
+
+<br/>
+
+---
+
+### Con qué trabajo
 
 **Lenguajes**
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts" alt="Lenguajes" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts&theme=dark" height="42" alt="Java, Python, JavaScript, TypeScript" />
 </p>
 
 **Frontend**
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,angular" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,angular&theme=dark" height="42" alt="HTML5, CSS3, Bootstrap, React, Angular" />
 </p>
 
-**Backend y Bases de Datos**
+**Backend y bases de datos**
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,mongodb,mysql" alt="Backend y Bases de Datos" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,mongodb,mysql&theme=dark" height="42" alt="Spring Boot, Node.js, Express, MongoDB, MySQL" />
 </p>
 
 **Herramientas**
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,idea,eclipse,git,github,vscode" alt="Herramientas" />
+  <img src="https://skillicons.dev/icons?i=aws,idea,eclipse,git,github,vscode&theme=dark" height="42" alt="AWS, IntelliJ IDEA, Eclipse, Git, GitHub, VS Code" />
 </p>
 
 **Agentes con IA**
 <p>
-  <img src="https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/GITHUB_COPILOT-0F172A?style=flat-square&logo=githubcopilot&logoColor=E2E8F0" alt="GitHub Copilot" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/GEMINI-0F172A?style=flat-square&logo=googlegemini&logoColor=7DD3FC" alt="Gemini" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/CLAUDE-0F172A?style=flat-square&logo=anthropic&logoColor=C7D2FE" alt="Claude" />
 </p>
 
 ---
 
-### Proyectos destacados
+### Formación, certificaciones e idiomas
 
-| Proyecto | Stack | Descripción |
-| :--- | :--- | :--- |
-| **[AmiSiSi-frontend](https://github.com/jesuscintaortega/AmiSiSi-frontend)** | JavaScript · HTML · CSS | *(Añade aquí en una línea qué hace la web y si tiene demo)* |
-| **[liga-pokemon-api-springboot](https://github.com/jesuscintaortega/liga-pokemon-api-springboot)** | Java · Spring Boot | *(Añade aquí en una línea qué endpoints o funciones ofrece)* |
-
----
-
-### Estadísticas de GitHub
-
-<!-- Opcional: si aún tienes pocos commits públicos, borra o comenta este bloque hasta que subas más actividad -->
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=jesuscintaortega&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&rank_icon=github" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jesuscintaortega&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=jesuscintaortega&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
+<p>
+  <img src="https://img.shields.io/badge/CFGS-Desarrollo_de_Aplicaciones_Web_·_En_curso-22D3EE?style=flat-square&labelColor=0F172A" alt="CFGS DAW" />
+  <br/>
+  <img src="https://img.shields.io/badge/CERT-Fundamentos_de_Python_1_(Cisco_%26_Python_Institute)-818CF8?style=flat-square&labelColor=0F172A" alt="Fundamentos de Python 1" />
+  <br/>
+  <img src="https://img.shields.io/badge/CERT-Introducción_a_GitHub_Copilot_(Microsoft_Learn)-818CF8?style=flat-square&labelColor=0F172A" alt="Introducción a GitHub Copilot" />
+  <br/>
+  <img src="https://img.shields.io/badge/INGLÉS-Cambridge_B1_Preliminary-38BDF8?style=flat-square&labelColor=0F172A" alt="Inglés B1" />
+</p>
 
 ---
 
-### Certificaciones
+### Fuera del código
 
-* **Fundamentos de Python 1** — Python Institute & Cisco
-* **Introducción a GitHub Copilot** — Microsoft Learn
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=90&section=footer" alt="Footer" width="100%"/>
-</div>
+Cuando cierro el editor: entreno en el gimnasio, juego en PC y monto mazos de Magic.
