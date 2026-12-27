@@ -37,6 +37,9 @@
 <div align="center">
   <img src="./formacion.svg" alt="Certificaciones y formación" width="100%" />
 </div>
+
+<br/>
+
 ### Actividad y commits
 
 <div align="center">
@@ -46,6 +49,5 @@
 <br/>
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=jesuscintaortega&show_icons=true&hide_border=true&bg_color=0B111B&title_color=22D3EE&icon_color=818CF8&text_color=CBD5E1&rank_icon=github" alt="Estadísticas de GitHub" />
-  <img height="155" src="https://streak-stats.demolab.com?user=jesuscintaortega&hide_border=true&background=0B111B&ring=22D3EE&fire=818CF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=64748B&stroke=1E293B" alt="Racha de commits" />
+  <img src="https://streak-stats.demolab.com?user=jesuscintaortega&hide_border=true&background=0B111B&ring=22D3EE&fire=818CF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=64748B&stroke=1E293B" alt="Racha de commits" />
 </div>
