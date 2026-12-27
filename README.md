@@ -34,19 +34,9 @@
 
 ### Certificaciones y formación
 
-<table>
-  <tr>
-    <td width="50%"><b>Fundamentos de Python 1</b><br/><sub>Python Institute &amp; Cisco</sub></td>
-    <td width="50%"><b>Introducción a GitHub Copilot</b><br/><sub>Microsoft Learn</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><b>CFGS Desarrollo de Aplicaciones Web</b><br/><sub>2º curso · IES Alonso de Avellaneda</sub></td>
-    <td width="50%"><b>Inglés · B1 Preliminary</b><br/><sub>Cambridge English</sub></td>
-  </tr>
-</table>
-
-<br/>
-
+<div align="center">
+  <img src="./formacion.svg" alt="Certificaciones y formación" width="100%" />
+</div>
 ### Actividad y commits
 
 <div align="center">
