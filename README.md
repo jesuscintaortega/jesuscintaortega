@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/jesus-cinta-ortega"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:j32u207@gmail.com"><img src="https://img.shields.io/badge/Email-j32u207%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" /></a>&nbsp;<img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Alcal%C3%A1_de_Henares%2C_Madrid-0F172A?style=flat-square&labelColor=1E293B" alt="Alcalá de Henares, Madrid" />&nbsp;<img src="https://img.shields.io/badge/Estado-Abierto_a_pr%C3%A1cticas-0F172A?style=flat-square&labelColor=166534" alt="Abierto a prácticas" />
+<a href="https://www.linkedin.com/in/jesus-cinta-ortega"><img src="./link-linkedin.svg" alt="LinkedIn — in/jesus-cinta-ortega" width="49%" /></a><a href="mailto:j32u207@gmail.com"><img src="./link-email.svg" alt="Email — j32u207@gmail.com" width="49%" /></a>
 
 </div>
 
@@ -26,39 +26,9 @@
 
 ### Tecnologías y herramientas
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <sub><b>Lenguajes</b></sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=java,python,js,ts&theme=dark" height="38" alt="Java, Python, JavaScript, TypeScript" />
-      <br/><br/>
-    </td>
-    <td align="center" width="50%">
-      <sub><b>Frontend</b></sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,angular&theme=dark" height="38" alt="HTML5, CSS3, Bootstrap, React, Angular" />
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <sub><b>Backend y bases de datos</b></sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=spring,nodejs,express,mongodb,mysql&theme=dark" height="38" alt="Spring Boot, Node.js, Express, MongoDB, MySQL" />
-      <br/><br/>
-    </td>
-    <td align="center" width="50%">
-      <sub><b>Herramientas</b></sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=aws,idea,eclipse,git,github,vscode&theme=dark" height="38" alt="AWS, IntelliJ IDEA, Eclipse, Git, GitHub, VS Code" />
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <sub><b>Agentes con IA</b></sub><br/><br/>
-      <img src="https://img.shields.io/badge/GitHub_Copilot-0F172A?style=flat-square&logo=githubcopilot&logoColor=E2E8F0" alt="GitHub Copilot" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Gemini-0F172A?style=flat-square&logo=googlegemini&logoColor=38BDF8" alt="Gemini" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Claude-0F172A?style=flat-square&logo=anthropic&logoColor=A5B4FC" alt="Claude" />
-      <br/><br/>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./stack.svg" alt="Tecnologías y herramientas" width="100%" />
+</div>
 
 <br/>
 
@@ -74,3 +44,18 @@
     <td width="50%"><b>Inglés · B1 Preliminary</b><br/><sub>Cambridge English</sub></td>
   </tr>
 </table>
+
+<br/>
+
+### Actividad y commits
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jesuscintaortega&bg_color=0B111B&color=7DD3FC&line=22D3EE&point=818CF8&area=true&area_color=22D3EE&hide_border=true&title_color=F8FAFC&radius=12" alt="Gráfico de commits de Jesús Cinta Ortega" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=jesuscintaortega&show_icons=true&hide_border=true&bg_color=0B111B&title_color=22D3EE&icon_color=818CF8&text_color=CBD5E1&rank_icon=github" alt="Estadísticas de GitHub" />
+  <img height="155" src="https://streak-stats.demolab.com?user=jesuscintaortega&hide_border=true&background=0B111B&ring=22D3EE&fire=818CF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=64748B&stroke=1E293B" alt="Racha de commits" />
+</div>
